@@ -1,0 +1,26 @@
+{
+  "assets": [
+    {
+      "id": "bitcoin",
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "tradingViewUrl": "https://www.tradingview.com/symbols/BTCUSD/",
+      "targetPrice": 45000,
+      "buyPrice": 42000,
+      "sellPrice": 48000,
+      "enabled": true,
+      "createdAt": "2026-06-04"
+    },
+    {
+      "id": "ethereum",
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "tradingViewUrl": "https://www.tradingview.com/symbols/ETHUSD/",
+      "targetPrice": 2500,
+      "buyPrice": 2300,
+      "sellPrice": 2700,
+      "enabled": true,
+      "createdAt": "2026-06-04"
+    }
+  ]
+}
